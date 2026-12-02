@@ -41,13 +41,13 @@
     },
     "SK하이닉스": {
         "ticker": "000660.KS",
-        "avg_price": 2679513.0,
-        "deposit": 2571742.0
+        "avg_price": 1487337.0,
+        "deposit": 11898696.0
     },
     "삼성전자": {
         "ticker": "005930.KS",
-        "avg_price": 351171.0,
-        "deposit": 3511710.0
+        "avg_price": 265047.0,
+        "deposit": 2120376.0
     },
     "삼성전기우": {
         "ticker": "009155.KS",
@@ -116,13 +116,13 @@
     },
     "ACE 삼성전자단일종목레버리지": {
         "ticker": "449060.KS",
-        "avg_price": 18964.0,
-        "deposit": 11508912.0
+        "avg_price": 17269.0,
+        "deposit": 12717253.0
     },
     "SOL SK하이닉스단일종목레버리지": {
-        "ticker": "454530.KS",
-        "avg_price": 20198.0,
-        "deposit": 21914830.0
+        "ticker": "453960.KS",
+        "avg_price": 14922.0,
+        "deposit": 10500166.0
     },
     "그래닛셔어즈 스페이스X -2X ETF": {
         "ticker": "SNK",
