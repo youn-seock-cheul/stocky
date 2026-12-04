@@ -15,7 +15,7 @@
         "deposit": 52287216.0
     },
     "RISE AI전력인프라": {
-        "ticker": "488340.KS",
+        "ticker": "488300.KS",
         "avg_price": 22557.0,
         "deposit": 8030292.0
     },
@@ -30,7 +30,7 @@
         "deposit": 7077000.0
     },
     "KoAct 글로벌양자컴퓨팅액티브": {
-        "ticker": "455910.KS",
+        "ticker": "456200.KS",
         "avg_price": 30773.0,
         "deposit": 6308465.0
     },
@@ -62,7 +62,7 @@
     "SK스퀘어": {
         "ticker": "402340.KS",
         "avg_price": 1822048.0,
-        "deposit": 5375558.0
+        "deposit": 5375553.0
     },
     "SNK": {
         "ticker": "SNK",
@@ -81,8 +81,8 @@
     },
     "삼성전기": {
         "ticker": "009150.KS",
-        "avg_price": 917752.0,
-        "deposit": 3211192.0
+        "avg_price": 950773.0,
+        "deposit": 2438275.0
     },
     "NAVER": {
         "ticker": "035420.KS",
@@ -120,9 +120,9 @@
         "deposit": 12717253.0
     },
     "SOL SK하이닉스단일종목레버리지": {
-        "ticker": "453960.KS",
+        "ticker": "456670.KS",
         "avg_price": 14922.0,
-        "deposit": 10490166.0
+        "deposit": 10500166.0
     },
     "그래닛셔어즈 스페이스X -2X ETF": {
         "ticker": "SNK",
